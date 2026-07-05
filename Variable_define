@@ -1,0 +1,14 @@
+import java.util.*;
+public class Variable_define {
+
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+	//boolean a=false;
+	int $ =10;
+	//i=0;
+	System.out.println($);
+	}
+
+	}
+
+
